@@ -8,10 +8,12 @@ pandas
 # Astronomy and solar physics
 astropy
 sunpy
+reproject
 
 # Visualization
 matplotlib
 
 # Additional dependencies that may be required by the above packages
 scipy
+
 pillow
