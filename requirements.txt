@@ -9,6 +9,7 @@ pandas
 astropy
 sunpy
 reproject
+mpl_animators
 
 # Visualization
 matplotlib
@@ -17,3 +18,4 @@ matplotlib
 scipy
 
 pillow
+
