@@ -1,0 +1,17 @@
+# Core web framework
+streamlit
+
+# Scientific computing and data manipulation
+numpy
+pandas
+
+# Astronomy and solar physics
+astropy
+sunpy
+
+# Visualization
+matplotlib
+
+# Additional dependencies that may be required by the above packages
+scipy
+pillow
